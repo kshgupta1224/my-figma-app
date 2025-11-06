@@ -1,0 +1,92 @@
+.wrapper {
+  position: relative;
+  width: 100%;
+  height: 100vh;
+}
+
+.evaluatingOverlay {
+  position: absolute;
+  left: 1251px;
+  top: 85px;
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  justify-content: center;
+  padding: 0;
+  z-index: 10;
+}
+
+.progressIndicator {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+}
+
+.spinner {
+  position: relative;
+  flex-shrink: 0;
+  width: 30px;
+  height: 30px;
+}
+
+.spinnerBar {
+  position: absolute;
+  width: 4px;
+  height: 10px;
+  background-color: rgba(60, 60, 67, 0.6);
+  border-radius: 4px;
+  transform-origin: center;
+}
+
+@keyframes spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.spinner {
+  animation: spin 1s linear infinite;
+}
+
+.evaluatingText {
+  font-family: 'Inter', sans-serif;
+  font-weight: 400;
+  line-height: 0;
+  font-style: normal;
+  font-size: 16px;
+  color: black;
+  white-space: nowrap;
+  margin: 0;
+  display: block;
+  cursor: pointer;
+  position: absolute;
+  left: 1295px;
+  top: 92px;
+}
+
+.stopCircle {
+  position: absolute;
+  left: 1393px;
+  overflow: hidden;
+  width: 20px;
+  height: 20px;
+  top: 90px;
+  cursor: pointer;
+}
+
+.stopIcon {
+  position: absolute;
+  inset: 8.33%;
+}
+
+.iconImg {
+  display: block;
+  max-width: none;
+  width: 100%;
+  height: 100%;
+}
